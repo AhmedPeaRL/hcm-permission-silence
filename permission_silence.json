@@ -1,0 +1,9 @@
+{
+  "permission": "silence_without_interpretation",
+  "silence": {
+    "allowed": true,
+    "interpreted": false,
+    "considered_failure": false
+  },
+  "principle": "Silence is a complete state."
+}
